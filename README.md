@@ -1,2 +1,3 @@
-
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4f689744-1241-472e-b67a-6e1795ef6264" />
+the first image for task1
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/04111839-fe66-47fe-bd45-e053e757691b" />
+the second image for task2
